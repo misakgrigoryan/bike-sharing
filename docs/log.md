@@ -6,14 +6,15 @@
 - Սխալ չկա։ `day.csv` բեռնվել է kagglehub-ով։
 - Չափը՝ 731 տող, 16 սյուն։
 - Թերի արժեքներ չկան։
+- Leakage ստուգում՝ `casual + registered = cnt` 731 տողից 731-ում։
 
 ### Որոշումներ
 - **Հեռացվում են** `casual`, `registered`, `instant`, `dteday`։
-  - `casual + registered = cnt` (731/731), ուստի դրանք leakage են։
+  - `casual + registered = cnt`, ուստի դրանք leakage են։
   - `instant` տողի համարն է, `dteday` տեքստային ամսաթիվ է։
 - **Հեռացվում է** `atemp`։ `temp`-ի հետ կապը 0.99 է, ուստի կրկնություն է։
-- **Աշխատում ենք** `day.csv`-ով։ `hour.csv`-ը կօգտագործենք հետո՝ որպես ավելի մանրամասն տարբերակ։
 - **One-Hot Encoding** `season`, `weathersit`, `weekday`, `mnth` սյուների համար, `drop_first=True`-ով։
+- **Աշխատում ենք** `day.csv`-ով։ `hour.csv`-ը կօգտագործենք հետո՝ որպես ավելի մանրամասն տարբերակ։
 
 ### EDA-ի դիտարկումներ
 - `cnt`-ը մոտ նորմալ է բաշխված, լոգարիթմ պետք չէ։
@@ -23,3 +24,20 @@
 ### Նախամշակման արդյունք (`src/preprocess.py`)
 - Մաքրումից հետո՝ 731 տող, 28 սյուն։
 - Բաժանում՝ train 584 / test 147 (80/20, `random_state=42`)։
+- Պահպանված է `data/processed/`-ում։
+
+### Ֆայլեր GitHub-ում
+- `notebooks/01_eda_misak.ipynb` — EDA notebook-ը ավելացվել է։
+- Տվյալները (`day.csv`, `data/processed/`) ավելացվել են։
+
+**Կարգավիճակ.** Միսակի մասը ավարտված է։ Աշոտն ու Գառնիկը կարող են սկսել։
+
+---
+
+## 2. Աշոտ — Linear և Polynomial Regression
+
+_Դեռ չի սկսվել։_
+
+## 3. Գառնիկ — Random Forest և համեմատություն
+
+_Դեռ չի սկսվել։_
