@@ -64,7 +64,42 @@
 - Որոշում — Պահպանել Linear Regression-ը
   որպես baseline մոդել։
 
-- Հաջորդը — Polynomial Regression degree 2 և 3։
+- Հաջորդը — Polynomial Regression degree 2 և 3
+### 2026-12-18 — Polynomial Regression
+
+- Արված քայլ — Կառուցվել են Polynomial Regression
+  degree 2 և 3 մոդելները temp հատկանիշի վրա։
+  Օգտագործվել են PolynomialFeatures, StandardScaler,
+  ColumnTransformer և Pipeline։
+
+- Արդյունք —
+
+  Degree 2
+  - Train MAE: 511.6580
+  - Train RMSE: 697.5771
+  - Train R²: 0.8673
+  - Test MAE: 550.7814
+  - Test RMSE: 756.0639
+  - Test R²: 0.8574
+
+  Degree 3
+  - Train MAE: 475.3747
+  - Train RMSE: 652.2705
+  - Train R²: 0.8839
+  - Test MAE: 496.7529
+  - Test RMSE: 690.4154
+  - Test R²: 0.8811
+
+- Խնդիր — Ակնհայտ overfitting չի հայտնաբերվել։
+  Արդյունքները գնահատվել են մեկ train/test բաժանմամբ։
+
+- Որոշում — Degree 3-ը լավագույն արդյունքն է
+  ցուցաբերել փորձարկված երեք մոդելների միջև։
+  Baseline-ի համեմատ MAE-ն նվազել է 15.01%-ով,
+  RMSE-ն՝ 13.51%-ով։
+
+- Հաջորդը — Պահպանել բոլոր մոդելների մետրիկները
+  results/linear_poly_metrics.csv ֆայլում։։
 ## 3. Գառնիկ — Random Forest և համեմատություն
 
 _Դեռ չի սկսվել։_
