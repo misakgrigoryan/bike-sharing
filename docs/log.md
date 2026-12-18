@@ -89,7 +89,30 @@
   - Test MAE: 496.7529
   - Test RMSE: 690.4154
   - Test R²: 0.8811
+### 2026-12-18 — Extended Polynomial Regression Analysis
 
+- Արված քայլ — Polynomial Regression-ի ընդլայնում
+  degree 2-ից մինչև degree 7։
+  Բոլոր 7 մոդելների համեմատություն։
+
+- Արդյունք —
+  - Degree 4 Test MAE: 495.6703
+  - Degree 4 Test RMSE: 688.5897
+  - Degree 4 Test R²: 0.8818
+  - Degree 5 Test RMSE: 688.3805
+  - CSV ֆայլը թարմացվել է՝ 7 տող, 7 սյուն։
+
+- Խնդիր — Degree 6 և 7 մոդելների դեպքում
+  նկատվել են overfitting-ի նախնական նշաններ։
+
+- Որոշում — Նախնական ընտրությունը Degree 4-ն է՝
+  հաշվի առնելով ամենացածր MAE-ն, փոքր
+  generalization gap-ը և մոդելի բարդությունը։
+  Degree 5-ի RMSE-ի բարելավումը կազմել է
+  ընդամենը մոտ 0.03%։
+
+- Հաջորդը — Արդյունքների համեմատություն
+  Random Forest մոդելի հետ։
 - Խնդիր — Ակնհայտ overfitting չի հայտնաբերվել։
   Արդյունքները գնահատվել են մեկ train/test բաժանմամբ։
 
