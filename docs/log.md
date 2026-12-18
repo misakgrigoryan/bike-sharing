@@ -43,7 +43,28 @@
 - Խնդիր — FileNotFoundError։
 - Որոշում — Օգտագործել /content ճանապարհը Colab-ում։
 - Հաջորդը — Linear Regression baseline։
+### Linear Regression Results and Analysis
+### 2026-12-18 — Linear Regression Baseline
 
+- Արված քայլ — Linear Regression մոդելի ուսուցում
+  բոլոր 28 հատկանիշներով։
+
+- Արդյունք —
+  - Train MAE: 548.3590
+  - Train RMSE: 749.6890
+  - Train R²: 0.8467
+  - Test MAE: 584.4505
+  - Test RMSE: 798.2933
+  - Test R²: 0.8411
+
+- Խնդիր — Ակնհայտ overfitting չի հայտնաբերվել։
+  Մոդելը կարող է ամբողջությամբ չնկարագրել
+  ջերմաստիճանի և պահանջարկի ոչ գծային կապը։
+
+- Որոշում — Պահպանել Linear Regression-ը
+  որպես baseline մոդել։
+
+- Հաջորդը — Polynomial Regression degree 2 և 3։
 ## 3. Գառնիկ — Random Forest և համեմատություն
 
 _Դեռ չի սկսվել։_
