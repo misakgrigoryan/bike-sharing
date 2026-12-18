@@ -35,7 +35,14 @@
 
 ## 2. Աշոտ — Linear և Polynomial Regression
 
-_Դեռ չի սկսվել։_
+### 2026-12-18 — Data Loading and Verification
+
+- Արված քայլ — Բեռնել և ստուգել չորս CSV ֆայլերը։
+- Արդյունք — X_train (584, 28), X_test (147, 28),
+  y_train (584, 1), y_test (147, 1)։
+- Խնդիր — FileNotFoundError։
+- Որոշում — Օգտագործել /content ճանապարհը Colab-ում։
+- Հաջորդը — Linear Regression baseline։
 
 ## 3. Գառնիկ — Random Forest և համեմատություն
 
